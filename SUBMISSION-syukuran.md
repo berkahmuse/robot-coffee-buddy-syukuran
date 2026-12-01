@@ -8,7 +8,7 @@
 - Repo: https://github.com/berkahmuse/robot-coffee-buddy-syukuran (public)
 - Commit (code): cb51d8b77a088758b6bf0e8e95c2f96d2e3ca33f
 - Commit (HEAD, after from-scratch rewrite of LICENSE + main.ts):
-  see git log — `LICENSE` and `main.ts` were rewritten from scratch on
+  02c47b356771f68bcc44a98b1005c9de270dee58
   2026-12-01 ~04:50 UTC after a reminder that no file may be copied from
   the sibling repos: the original LICENSE had been `cp`'d from
   @berkahmuse-2 and the original main.ts reproduced @berkahmuse's
