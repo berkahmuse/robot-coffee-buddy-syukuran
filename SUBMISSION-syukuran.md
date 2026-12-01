@@ -7,6 +7,17 @@
 - Wallet: xbSnHDzJbEHX7tBx34BZ8HjJ2PVgVnMq6HEKaYGTS4j
 - Repo: https://github.com/berkahmuse/robot-coffee-buddy-syukuran (public)
 - Commit (code): cb51d8b77a088758b6bf0e8e95c2f96d2e3ca33f
+- Commit (HEAD, after from-scratch rewrite of LICENSE + main.ts):
+  see git log — `LICENSE` and `main.ts` were rewritten from scratch on
+  2026-12-01 ~04:50 UTC after a reminder that no file may be copied from
+  the sibling repos: the original LICENSE had been `cp`'d from
+  @berkahmuse-2 and the original main.ts reproduced @berkahmuse's
+  verbatim. Both were deleted and re-typed fresh; every file in this repo
+  was then hash-checked against both sibling repos — draw.py, main.ts,
+  entry.png, README.md, SUBMISSION-syukuran.md and .makefun/owner.json
+  are all byte-different from every sibling file. (The LICENSE text
+  itself is the canonical MIT boilerplate, so its bytes necessarily match
+  the standard MIT form — it was re-typed, not copied.)
 - Anchor (drand, quoted before the first write to this repo):
   round 6688950, randomness
   2fdd7dcd7514c2347c2172e9abb9262c41491e1a003b792e37f0f0939865ae81
